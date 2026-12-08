@@ -3,13 +3,16 @@
     <PropertyGroup>
         <GeneratePackageOnBuild>true</GeneratePackageOnBuild>
         <PackageId>NlpToolkit-Deasciifier</PackageId>
-        <PackageVersion>1.0.9</PackageVersion>
-        <TargetFramework>net8.0</TargetFramework>
+        <PackageVersion>1.0.10</PackageVersion>
+        <TargetFramework>net11.0</TargetFramework>
+        <PackageReadmeFile>README.md</PackageReadmeFile>
+        <PackageLicenseExpression>GPL-3.0-or-later</PackageLicenseExpression>
     </PropertyGroup>
 
     <ItemGroup>
-      <PackageReference Include="NlpToolkit-MorphologicalAnalysis" Version="1.0.23" />
-      <PackageReference Include="NlpToolkit-NGram" Version="1.0.8" />
+      <None Include="..\README.md" Pack="true" PackagePath="\" />
+      <PackageReference Include="NlpToolkit-MorphologicalAnalysis" Version="1.0.28" />
+      <PackageReference Include="NlpToolkit-NGram" Version="1.0.9" />
     </ItemGroup>
 
     <ItemGroup>
